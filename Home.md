@@ -68,4 +68,4 @@ Bu politikayı gerektiğinde güncelleyebiliriz. Güncel sürüm bu sayfada yay�
 
 **Geliştirici:** Büşra Kayır
 
-**E-posta:** [busrayakayir9@gmail.com](mailto:busrayakayir9@gmail.com)
+**E-posta:** [busrakayir9@gmail.com](mailto:busrakayir9@gmail.com)
